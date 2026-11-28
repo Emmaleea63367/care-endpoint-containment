@@ -1,0 +1,299 @@
+{
+  "initial_count": 12,
+  "operations": {
+    "limit-path": [
+      "asset",
+      "boot",
+      "policy_rev",
+      "paths"
+    ],
+    "restore-path": [
+      "asset",
+      "boot",
+      "policy_rev",
+      "paths"
+    ],
+    "handover-calls": [
+      "asset",
+      "boot",
+      "destination"
+    ],
+    "collect-observation": [
+      "asset",
+      "boot",
+      "observation"
+    ]
+  },
+  "events": [
+    {
+      "id": "endpoint-001",
+      "stream": "inventory",
+      "at": "2026-12-02T07:00:00Z",
+      "body": {
+        "asset": "AS-11",
+        "name": "Desk-1",
+        "agent": "north",
+        "boot": "11a",
+        "capabilities": [
+          "records",
+          "calls",
+          "evidence"
+        ],
+        "zone": "north"
+      }
+    },
+    {
+      "id": "endpoint-002",
+      "stream": "inventory",
+      "at": "2026-12-02T07:00:00Z",
+      "body": {
+        "asset": "AS-21",
+        "name": "Desk-1",
+        "agent": "south",
+        "boot": "21a",
+        "capabilities": [
+          "records",
+          "calls",
+          "evidence"
+        ],
+        "zone": "south"
+      }
+    },
+    {
+      "id": "endpoint-003",
+      "stream": "assignment",
+      "at": "2026-12-02T07:01:00Z",
+      "body": {
+        "asset": "AS-11",
+        "boot": "11a",
+        "current_calls": true,
+        "standby": "broadcast-n",
+        "standby_confirmed": false
+      }
+    },
+    {
+      "id": "endpoint-004",
+      "stream": "assignment",
+      "at": "2026-12-02T07:01:00Z",
+      "body": {
+        "asset": "AS-21",
+        "boot": "21a",
+        "current_calls": true,
+        "standby": "broadcast-s",
+        "standby_confirmed": true
+      }
+    },
+    {
+      "id": "endpoint-005",
+      "stream": "signals",
+      "at": "2026-12-02T07:04:00Z",
+      "body": {
+        "alert": "A7",
+        "asset": "AS-11",
+        "boot": "11a",
+        "agent": "north",
+        "confidence": "verified",
+        "ref": "sig-a7",
+        "limit": [
+          "calls"
+        ]
+      }
+    },
+    {
+      "id": "endpoint-006",
+      "stream": "signals",
+      "at": "2026-12-02T07:04:00Z",
+      "body": {
+        "alert": "A8",
+        "asset": "AS-11",
+        "boot": "11a",
+        "agent": "north",
+        "confidence": "verified",
+        "ref": "sig-a8",
+        "limit": [
+          "records"
+        ]
+      }
+    },
+    {
+      "id": "endpoint-007",
+      "stream": "signals",
+      "at": "2026-12-02T07:01:00Z",
+      "body": {
+        "alert": "A9",
+        "asset": "AS-21",
+        "boot": "old21",
+        "agent": "south",
+        "confidence": "verified",
+        "ref": "sig-a9",
+        "limit": [
+          "records"
+        ]
+      }
+    },
+    {
+      "id": "endpoint-008",
+      "stream": "signals",
+      "at": "2026-12-02T07:02:00Z",
+      "body": {
+        "alert": "A10",
+        "asset": null,
+        "boot": null,
+        "agent": "south",
+        "confidence": "incomplete",
+        "ref": "sig-a10",
+        "limit": [
+          "calls"
+        ]
+      }
+    },
+    {
+      "id": "endpoint-009",
+      "stream": "control",
+      "at": "2026-12-02T07:06:00Z",
+      "body": {
+        "asset": "AS-11",
+        "boot": "11a",
+        "rev": 3,
+        "limits": [
+          "records"
+        ],
+        "state": "observed"
+      }
+    },
+    {
+      "id": "endpoint-010",
+      "stream": "control",
+      "at": "2026-12-02T07:06:00Z",
+      "body": {
+        "asset": "AS-21",
+        "boot": "21a",
+        "rev": 1,
+        "limits": [],
+        "state": "observed"
+      }
+    },
+    {
+      "id": "endpoint-011",
+      "stream": "review",
+      "at": "2026-12-02T07:09:00Z",
+      "body": {
+        "alert": "A8",
+        "asset": "AS-11",
+        "boot": "11a",
+        "disposition": "false-positive",
+        "rev": 1
+      }
+    },
+    {
+      "id": "endpoint-012",
+      "stream": "control",
+      "at": "2026-12-02T07:11:00Z",
+      "body": {
+        "id": "records-release",
+        "asset": "AS-11",
+        "boot": "11a",
+        "rev": 4,
+        "limits": [],
+        "state": "uncertain"
+      }
+    },
+    {
+      "id": "endpoint-013",
+      "stream": "assignment",
+      "at": "2026-12-02T07:12:00Z",
+      "body": {
+        "asset": "AS-11",
+        "boot": "11a",
+        "current_calls": true,
+        "standby": "broadcast-n",
+        "standby_confirmed": true
+      }
+    },
+    {
+      "id": "endpoint-014",
+      "stream": "signals",
+      "at": "2026-12-02T07:13:00Z",
+      "body": {
+        "alert": "A11",
+        "asset": "AS-11",
+        "boot": "11a",
+        "agent": "north",
+        "confidence": "verified",
+        "ref": "sig-a11",
+        "limit": [
+          "records"
+        ]
+      }
+    },
+    {
+      "id": "endpoint-015",
+      "stream": "review",
+      "at": "2026-12-02T07:15:00Z",
+      "body": {
+        "alert": "A7",
+        "asset": "AS-11",
+        "boot": "11a",
+        "disposition": "clean",
+        "rev": 1
+      }
+    },
+    {
+      "id": "endpoint-016",
+      "stream": "control",
+      "at": "2026-12-02T07:17:00Z",
+      "body": {
+        "id": "records-release",
+        "asset": "AS-11",
+        "boot": "11a",
+        "rev": 4,
+        "limits": [],
+        "state": "applied"
+      }
+    },
+    {
+      "id": "endpoint-017",
+      "stream": "control",
+      "at": "2026-12-02T07:18:00Z",
+      "body": {
+        "id": "new-records-limit",
+        "asset": "AS-11",
+        "boot": "11a",
+        "rev": 5,
+        "limits": [
+          "records"
+        ],
+        "state": "applied"
+      }
+    },
+    {
+      "id": "endpoint-018",
+      "stream": "inventory",
+      "at": "2026-12-02T07:20:00Z",
+      "body": {
+        "asset": "AS-11",
+        "name": "Desk-1",
+        "agent": "north",
+        "boot": "11b",
+        "capabilities": [
+          "records",
+          "calls",
+          "evidence"
+        ],
+        "zone": "north"
+      }
+    },
+    {
+      "id": "endpoint-019",
+      "stream": "review",
+      "at": "2026-12-02T07:19:00Z",
+      "body": {
+        "alert": "A11",
+        "asset": "AS-11",
+        "boot": "11a",
+        "disposition": "clean",
+        "rev": 1
+      }
+    }
+  ]
+}
